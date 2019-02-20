@@ -7,7 +7,7 @@
 | Line | 6(5) | 5(4) | -5(-4) | -4(-3) ?| no | Entire | n/a | -4(-3) |
 | Square | 4(3)  | 3(2) | -4(-3) | entire | no | entire | -4(-3) | n/a |
 
-Further assumptions:
+Design notes and assumptions:
 * Close columns cannot maneuver as easily as Open columns. Can't wheel or incline.
  
 * Closed columns would be as slow as a square. Essentially changes formation into a close column, moves a bit then changes back to closed column again. Can't wheel or incline.
